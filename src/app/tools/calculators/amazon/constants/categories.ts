@@ -1,0 +1,25 @@
+import type { AmazonCategory } from '../lib/types'
+
+export const AMAZON_CATEGORIES: AmazonCategory[] = [
+  { value: 'eletronicos',             label: 'Eletrônicos e Outros',           rate: 0.15 },
+  { value: 'eletrodomesticos',        label: 'Eletrodomésticos (Linha Branca)',rate: 0.09 },
+  { value: 'tv_audio',               label: 'TV, Áudio e Cinema',             rate: 0.09 },
+  { value: 'alimentos',              label: 'Alimentos e Bebidas',            rate: 0.10 },
+  { value: 'casa_ferramentas',       label: 'Casa e Ferramentas',             rate: 0.11 },
+  { value: 'esportes',               label: 'Esportes e Lazer',               rate: 0.11 },
+  { value: 'saude',                  label: 'Saúde',                          rate: 0.12 },
+  { value: 'automotivo',             label: 'Automotivo',                     rate: 0.12 },
+  { value: 'videogames',             label: 'Video Games',                    rate: 0.13 },
+  { value: 'camera',                 label: 'Câmera e Fotografia',            rate: 0.13 },
+  { value: 'escritorio',             label: 'Escritório e Papelaria',         rate: 0.13 },
+  { value: 'livros',                 label: 'Livros',                         rate: 0.15 },
+  { value: 'moda',                   label: 'Moda (Roupas, Calçados)',        rate: 0.15 },
+  { value: 'beleza',                 label: 'Beleza e Cuidados Pessoais',     rate: 0.15 },
+  { value: 'bebes',                  label: 'Bebês',                          rate: 0.15 },
+  { value: 'brinquedos',             label: 'Brinquedos e Jogos',             rate: 0.15 },
+  { value: 'petshop',                label: 'Pet Shop',                       rate: 0.15 },
+  { value: 'jardim',                 label: 'Jardim e Piscina',               rate: 0.15 },
+  { value: 'moveis',                 label: 'Móveis',                         rate: 0.15, tierThreshold: 200, tierExcessRate: 0.10 },
+  { value: 'acessorios_eletronicos', label: 'Acessórios Eletrônicos',         rate: 0.15, tierThreshold: 100, tierExcessRate: 0.10 },
+  { value: 'outros',                 label: 'Outros',                         rate: 0.15 },
+]
